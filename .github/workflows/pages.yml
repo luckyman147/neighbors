@@ -1,0 +1,33 @@
+# Puts this folder online at https://luckyman147.github.io/neighbors, where installed copies of Neighbor look for updates.
+# When GitHub's usual machines are busy, start it by hand on another kind.
+name: Publish page
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      machine:
+        description: Kind of machine
+        type: choice
+        default: ubuntu-latest
+        options: [ubuntu-latest, ubuntu-24.04-arm, windows-latest, macos-latest]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  publish:
+    runs-on: ${{ inputs.machine || 'ubuntu-latest' }}
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+      - id: deploy
+        uses: actions/deploy-pages@v5
