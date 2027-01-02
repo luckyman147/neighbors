@@ -70,10 +70,10 @@ a{color:inherit;text-underline-offset:3px}
     <h1>Copy to the computer next to you</h1>
     <p>Neighbor sends files, folders, text and pictures straight from one PC to another, with Windows or Ubuntu on either side. There is no cloud and no account.</p>
     <div class="choose" id="choose">
-      <a class="get" id="win" href="https://github.com/luckyman147/neighbors/releases/download/v0.9.4/Neighbor.exe" download>Download for Windows</a>
+      <a class="get" id="win" href="https://github.com/luckyman147/neighbors/releases/download/v0.9.5/Neighbor.exe" download>Download for Windows</a>
       <a class="get second" id="ubu" href="#ubuntu">Install on Ubuntu</a>
     </div>
-    <div class="facts">Version 0.9.4. Windows 10 and 11, 69 MB. Ubuntu 22.04 and newer, 39 MB. Both 64-bit.</div>
+    <div class="facts">Version 0.9.5. Windows 10 and 11, 69 MB. Ubuntu 22.04 and newer, 39 MB. Both 64-bit.</div>
     <div class="facts" id="notpc" hidden>Neighbor runs on Windows and Ubuntu. Open this page on your PC to install it.</div>
   </header>
 </div>
@@ -124,7 +124,7 @@ a{color:inherit;text-underline-offset:3px}
       <div id="windows">
         <h3>Windows</h3>
         <ol>
-          <li><a href="https://github.com/luckyman147/neighbors/releases/download/v0.9.4/Neighbor.exe" download>Download Neighbor.exe</a> and put it somewhere it can stay, such as the Desktop.</li>
+          <li><a href="https://github.com/luckyman147/neighbors/releases/download/v0.9.5/Neighbor.exe" download>Download Neighbor.exe</a> and put it somewhere it can stay, such as the Desktop.</li>
           <li>Open it. There is nothing else to install.</li>
           <li>If Windows Firewall asks, choose Allow.</li>
         </ol>
@@ -133,12 +133,12 @@ a{color:inherit;text-underline-offset:3px}
         <h3>Ubuntu</h3>
         <ol>
           <li>Open Terminal with Ctrl+Alt+T, paste this and press Enter. Ubuntu asks for your password.
-            <div class="cmd"><code id="cmd">cd /tmp &amp;&amp; wget -O neighbor.deb https://github.com/luckyman147/neighbors/releases/download/v0.9.4/neighbor_0.9.4_amd64.deb &amp;&amp; sudo apt install ./neighbor.deb</code><button type="button" id="copy" aria-live="polite">Copy</button></div>
+            <div class="cmd"><code id="cmd">cd /tmp &amp;&amp; wget -O neighbor.deb https://github.com/luckyman147/neighbors/releases/download/v0.9.5/neighbor_0.9.5_amd64.deb &amp;&amp; sudo apt install ./neighbor.deb</code><button type="button" id="copy" aria-live="polite">Copy</button></div>
           </li>
           <li>Open Neighbor from your apps.</li>
           <li>To see Copy to neighbor when you right-click, close the Files app, run <code>nautilus -q</code> once, and open Files again.</li>
         </ol>
-        <p class="note">Prefer to download it yourself? <a href="https://github.com/luckyman147/neighbors/releases/download/v0.9.4/neighbor_0.9.4_amd64.deb" download>neighbor_0.9.4_amd64.deb</a>. If you turned on Ubuntu's firewall, also run <code>sudo ufw allow Neighbor</code>. To remove Neighbor, run <code>sudo apt remove neighbor</code>.</p>
+        <p class="note">Prefer to download it yourself? <a href="https://github.com/luckyman147/neighbors/releases/download/v0.9.5/neighbor_0.9.5_amd64.deb" download>neighbor_0.9.5_amd64.deb</a>. If you turned on Ubuntu's firewall, also run <code>sudo ufw allow Neighbor</code>. To remove Neighbor, run <code>sudo apt remove neighbor</code>.</p>
       </div>
     </div>
   </div>
@@ -157,7 +157,7 @@ a{color:inherit;text-underline-offset:3px}
 <section class="wrap end" style="padding-top:0">
   <h2>Updates keep everything</h2>
   <p>Neighbor tells you when a new version is ready. Click Update now, and it restarts with your history, paired computers and settings still in place. Ubuntu asks for your password first.</p>
-  <p>New in 0.9.4: The direct link should now also open for the second and later transfers, not only the first. With the zip option on, folders over 1 GB go in several zips, so sending starts sooner. The direct link between Windows and Ubuntu is still new.</p>
+  <p>New in 0.9.5: You can choose between chunks of 1 GB and all together. Chunks arrive as one folder after one question, and up to 3 zips are made while one is sent. Needs this version on both computers.</p>
 </section>
 
 <script>
